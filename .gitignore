@@ -1,0 +1,13 @@
+# secrets
+*.csv
+*accessKeys*
+.env
+.aws/
+
+# data (keep PDFs out of the repo)
+docs/
+*.pdf
+
+# python
+__pycache__/
+.venv/
